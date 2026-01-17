@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Portal</title>
+<style>
+    *{
+        padding: 0; margin: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: #f7f9fc;
+        font: Arial;
+    }
+    h1{
+        text-align: center;
+        padding: 10px;
+    }
+    h2{
+        text-align: center;
+        padding: 10px;
+    }
+    .img1{
+        display: block;
+        margin: 0 auto;
+        height: 200px;
+        width: 200px;
+        border-radius: 10px;
+        box-shadow: rgba(0, 0, 0, 0.166);
+    }
+    form{
+        padding: 20px;
+        border: 2px solid gray;
+        width: 400px;
+        background-color: white;
+        margin: 30px;
+        margin: 0 auto;
+        border-radius: 5px;
+
+    }
+    input{
+        padding: 5px;
+        height: 35px;
+        width: 100%;
+        margin-bottom: 10px;
+
+    }
+    select{
+         padding: 5px;
+        height: 35px;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    textarea{
+         padding: 5px;
+        height: 35px;
+        width: 100%;
+        margin-bottom: 10px;
+
+    }
+    button{
+        background-color: #2B6CB0;
+        color: white;
+        padding: 8px 16px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    button:hover{
+        background-color: #1e4f8a;
+    }
+
+</style>
+</head>
+<body>
+    <h1>"Newton College - Student Admission Portal"</h1>
+    <h2 style="text-decoration: underline;">"Welcome to the Online Admission Form"</h2>
+    <img class="img1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_G1ookPK4B-vuf-WF_dCFVZ58twu3peMZBA&s" alt="Newton">
+    <h3 style="text-align: center;padding: 10px;">"Please fill your details accurately to apply for Admission to your preferred course"</h3>
+    <form>
+        <h4>Full Name:-</h4><input type="text" id="fullname" placeholder="Enter">
+        <h4>Email:-</h4><input type="email" id="email" placeholder="Enter">
+        <h4>Contact No.:-</h4><input type="number" id="contactno." placeholder="Enter">
+        <h4>Course:-</h4><select id="Course" name="Course">
+            <option value="select">Select</option>
+            <option value="AI">Artifial Intelligence</option>
+            <option value="Robo">Robotics</option>
+            <option value="TE">Tech. Entrepreneurship</option>
+            </select>
+        <h4>Address:-</h4><textarea></textarea>
+        <h4>Upload Photo:-</h4><input type="file" id="Photo"><br>
+        <button type="submit" id="button">Submit</button>
+
+        
+    </form>
+    <footer style="text-align: center;">@2025 Newton College. All Rights Reserved</footer>
+</body>
+</html>
